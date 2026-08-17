@@ -1,0 +1,249 @@
+/* =========================================
+   CONFIGURACIÓN GENERAL
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    background: #000;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+}
+
+
+/* =========================================
+   ÁREA DEL JUEGO
+
+   Las imágenes son 1280 x 720
+   = proporción 16:9
+========================================= */
+
+#game {
+
+    position: relative;
+
+    width: 100vw;
+    height: 100vh;
+
+    max-width: 177.78vh;
+    max-height: 56.25vw;
+
+    aspect-ratio: 16 / 9;
+
+    overflow: hidden;
+
+    background: #000;
+}
+
+
+/* =========================================
+   SLIDES
+========================================= */
+
+.slide {
+
+    position: absolute;
+
+    width: 100%;
+    height: 100%;
+
+    top: 0;
+    left: 0;
+
+    display: none;
+}
+
+
+/*
+   SOLAMENTE EL SLIDE ACTIVO
+   SE MUESTRA.
+*/
+
+.slide.active {
+    display: block;
+}
+
+
+/* =========================================
+   IMÁGENES
+========================================= */
+
+.slide img {
+
+    position: absolute;
+
+    width: 100%;
+    height: 100%;
+
+    left: 0;
+    top: 0;
+
+    display: block;
+
+    object-fit: fill;
+
+    user-select: none;
+
+    pointer-events: none;
+}
+
+
+/* =========================================
+   BOTÓN JUGAR
+========================================= */
+
+#btnJugar {
+
+    position: absolute;
+
+    z-index: 10;
+
+    left: 50%;
+    top: 82%;
+
+    transform: translate(-50%, -50%);
+
+    width: 190px;
+    height: 65px;
+
+    background: #172b31;
+
+    border: 3px solid #d5b46a;
+
+    color: white;
+
+    font-family: Georgia, serif;
+
+    font-size: 28px;
+
+    font-weight: bold;
+
+    letter-spacing: 4px;
+
+    cursor: pointer;
+
+    text-shadow: 2px 2px 3px #000;
+
+    box-shadow:
+        0 5px 10px rgba(0, 0, 0, 0.8);
+
+    pointer-events: auto;
+}
+
+
+/* =========================================
+   BOTONES DE PERSONAJES
+========================================= */
+
+.btn-personaje {
+
+    position: absolute;
+
+    z-index: 10;
+
+    transform: translate(-50%, -50%);
+
+    width: 150px;
+    height: 55px;
+
+    background: #172b31;
+
+    border: 3px solid #d5b46a;
+
+    color: white;
+
+    font-family: Georgia, serif;
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    text-shadow: 2px 2px 3px #000;
+
+    box-shadow:
+        0 5px 10px rgba(0, 0, 0, 0.8);
+}
+
+
+/* =========================================
+   BOTÓN KRIS
+========================================= */
+
+.btn-kris {
+
+    left: 21%;
+    top: 82%;
+}
+
+
+/* =========================================
+   BOTÓN SUSIE
+========================================= */
+
+.btn-susie {
+
+    left: 78%;
+    top: 82%;
+}
+
+
+/* =========================================
+   EFECTOS DE LOS BOTONES
+========================================= */
+
+button:hover {
+
+    background: #684b2b;
+
+    transform:
+        translate(-50%, -50%)
+        scale(1.08);
+}
+
+
+button:active {
+
+    transform:
+        translate(-50%, -50%)
+        scale(0.95);
+}
+
+
+/* =========================================
+   CELULARES
+========================================= */
+
+@media (max-width: 600px) {
+
+    #btnJugar {
+
+        width: 140px;
+        height: 50px;
+
+        font-size: 20px;
+    }
+
+
+    .btn-personaje {
+
+        width: 110px;
+        height: 45px;
+
+        font-size: 15px;
+    }
+}
